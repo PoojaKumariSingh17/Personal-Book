@@ -22,6 +22,8 @@ class BookRepositoryTests {
         List<Book> books = bookRepository.findAll();
         assertThat(books).hasSize(2);
         assertThat(books).extracting(Book::getTitle).containsExactlyInAnyOrder("Title One", "Title Two");
+//        assertThat(books).extracting(Book::getTitle).containsExactlyInAnyOrder("Title One", "Title Two","Title Three");
+
     }
 }
 

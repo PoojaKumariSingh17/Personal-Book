@@ -24,6 +24,12 @@ public class BookController {
         return bookRepository.findAll();
     }
 
+    @PostMapping("/saveBooks")
+    public Book createBooks(@RequestBody Book book ) {
+    	return bookRepository.save(book);
+    }
+    
+    
     @GetMapping("/google")
     public GoogleBook searchGoogleBooks(@RequestParam("q") String query,
                                         @RequestParam(value = "maxResults", required = false) Integer maxResults,
